@@ -8,11 +8,14 @@ Live: https://hkazemabad.github.io
 ```
 index.html            page skeleton, SEO meta tags, structured data
 css/style.css         design — colours and fonts are at the top (:root)
+css/fonts.css         self-hosted fonts (no Google Fonts connection, GDPR)
 js/content.js         ALL texts in English (en) and German (de)  ← edit this
 js/main.js            renders the page from content.js, language switch, menu
 assets/hoda.jpg       profile photo
 assets/CV_…_EN.pdf    CV linked from the English page
 assets/CV_…_DE.pdf    CV linked from the German page
+assets/fonts/         font files (SIL Open Font License)
+privacy.html          privacy policy (German / English), linked in the footer
 404.html              "page not found"
 robots.txt, sitemap.xml
 ```

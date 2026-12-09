@@ -116,13 +116,13 @@
           <ul class="ticks">${pr.points.map(x => `<li>${x}</li>`).join("")}</ul>
           ${chips(pr.tech, "small")}
         </article>`).join("")}
-        <p class="soon reveal"><strong>${p.soon}.</strong> ${p.soonText}</p>
+
       </div></div>`;
 
     /* RESEARCH */
     const r = c.research;
     $("research").innerHTML = head(++n, r.kicker, r.title,
-      `<a class="text-link" href="${L.orcid}" target="_blank" rel="noopener">${icon("orcid", "ic sm")}${r.orcid}</a>`) + `
+      `<a class="text-link" href="${L.scholar}" target="_blank" rel="noopener">${r.orcid}${icon("arrow", "ic sm")}</a>`) + `
       <div class="sec-body"><ol class="rows pubs">${r.items.map(pb => `
         <li class="row reveal"><div class="row-meta">${pb.year}</div><div class="row-main">
           <h3 class="serif"><a href="${pb.url}" target="_blank" rel="noopener">${pb.title}</a></h3>
@@ -168,7 +168,7 @@
     });
 
     /* FOOTER */
-    $("footer").innerHTML = `<span>© ${new Date().getFullYear()} ${SITE.name}. ${c.footer.rights}</span><span>${c.footer.built}</span>`;
+    $("footer").innerHTML = `<span>© ${new Date().getFullYear()} ${SITE.name}. ${c.footer.rights}</span><span><a href="privacy.html">${c.footer.privacy}</a> · ${c.footer.built}</span>`;
 
     observe();
   }
